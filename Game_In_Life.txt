@@ -1,0 +1,61 @@
+Project Specification: Game In Life
+Author: Daniel Reibarkh
+
+
+PROJECT OVERVIEW
+
+The objective of Game In Life is to provide a centralized web
+platform where users can schedule and reserve games in Israel.
+For example, a user can coordinate and book a match against a
+friend in a public park. In addition, the platform connects
+players with compatible opponents and facilitates tournament
+registration
+
+
+USER ROLES AND PERMISSIONS
+
+User: Regular player with the ability to reserve games and
+register for tournaments
+
+Organizer: Inherits all User capabilities, with the additional
+permission to create and manage tournaments
+
+Judge / Referee: Inherits all User capabilities, with the
+ability to register as an official before tournaments and
+evaluate whether participants have violated rules
+
+Admin: Inherits all User capabilities, with administrative authority to ban accounts, cancel tournaments, and remove users or officials from tournaments.
+
+
+PROBLEM STATEMENTS
+
+User
+Coordinating a time and location to play with an acquaintance is time-consuming, as conflicting schedules often make finding a mutually suitable slot difficult. Finding new opponents currently requires joining disparate community groups, demanding significant effort without guaranteeing an opponent of appropriate skill or availability.
+
+Organizer
+Organizing a tournament requires manual coordination to identify and reserve a venue, recruit qualified judges or referees, and market the event to invite players.
+
+Judge / Referee
+No explicit operational problems currently identified; role inclusion is required to ensure proper officiating and rule enforcement during competitive tournament play.
+
+Admin
+Platform and community administrators lack effective mechanisms to penalize or restrict players who cheat during in-person matches.
+
+
+USE CASES
+
+1. Opponent Matching and Booking
+Actor: User
+Flow: A user seeking an opponent for the following day accesses the platform, selects a desired venue and time window, and matches with an available opponent meeting their criteria.
+
+2. Tournament Creation
+Actor: Organizer
+Flow: An organizer accesses the platform to set up a new tournament by defining the date, time, and venue, issuing invitations to judges/referees, configuring entry criteria (such as minimum ELO), and opening registration for participants.
+
+3. Tournament Officiating Registration
+Actor: Judge / Referee
+Flow: A certified judge or referee reviews the listing of open tournaments and submits an application to the tournament organizer to officiate.
+
+4. Infraction Review and Account Moderation
+Actor: Admin
+Flow: Following multiple user complaints regarding a player, an administrator requests a judge or referee to review the reported player's match history. If the judge confirms unsportsmanlike conduct or cheating, the administrator bans the user's account.
