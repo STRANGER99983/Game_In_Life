@@ -1,0 +1,66 @@
+Authors name - Daniel Reibarkh
+Project name - Game In Life
+
+
+IDEA:
+
+I want to built a site were people will be able to reserve
+different games all around the world, for example, a user can
+reserve a game against his friend in a park. Also people
+will be able to find opponents to play against and users
+can registrate themselves into tournaments
+
+
+MAIN USERS:
+
+User - a normal player. Can reserve games and registrate into
+tournaments
+
+Organizer - User + can create tournaments
+
+Judge/Refery - User + can registrate himself as a judge/refery
+before tournaments, can determine if User was playing against
+the rules
+
+Admin - User + can ban any account, can cancel any tournament,
+can remove users and judges/referies from tournaments
+
+
+TODAY'S PROBLEMS:
+
+User - it takes a lot of time to find a place and time to 
+play against a friend, because user and his friend can have
+plans so they might not find a suitable time and place.
+To find a new opponent a user must join some groups to find
+people who can play against him, and it might take a lot of
+time and effort, and not always user can find a suitable
+opponent
+
+Organizer - to organize a tournament an organizer must find
+a place, reserve it, find judge/refery and invite players
+
+Judge/Refery - no problems
+P.S. Yes, I can't think of any problems that judges/referies
+have today. I added them because they must be during
+tournaments
+
+Admin - admins can't ban players in real life when they cheat
+
+
+USE CASES:
+
+User wants to find an opponent to play against tomorrow. User
+opens my site, finds a place where he wants to play, chooses
+time and finds a suitable opponent
+
+Organizer wants to create a tournament. Organizer opens my
+site, chooses time and place, invites judges/referies,
+puts a minimum on ELO and waits for users to sign in
+
+Judge/Refery wants to be on the tournament. Judge/Refery opens
+all open tournaments and sends his request to an Organizer
+
+Admin wants to ban a User that got too many complaints. Admin
+asks Judge/Refey to check Users history of games and determine
+if User was cheating. If Judge/Refey says that User was
+cheating Admin bans Users account
