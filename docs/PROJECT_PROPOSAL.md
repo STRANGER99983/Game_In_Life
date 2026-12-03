@@ -41,10 +41,10 @@ For the first version (**MVP**), the core features will be:
 ## 5. Data & Database Structure (4 Core Tables + 1 Junction Table)
 The system will use a relational database consisting of 4 core data tables and 1 junction table:
 
-1. **Users:** Stores `user_id` (PK), full name, email, password hash, nickname, role/status (`User`, `Organizer`, or `Admin`), and ELO ratings per game type.
+1. **Users:** Stores `user_id` (PK), full name, email, password hash, nickname, role/status (`User`, `Organizer`, or `Admin`), ELO ratings per game type, `is_banned` flag, and `last_profile_update` timestamp.
 2. **Locations:** Stores `location_id` (PK), venue name, exact street address, map coordinates (latitude/longitude), user ratings/comments, and popularity count (total games played at the venue).
-3. **Games:** Stores `game_id` (PK), references to the two players (`player1_id`, `player2_id` — FKs to `Users`), their ELO ratings at the time of the match, `location_id` (FK to `Locations`), scheduled date/time, game status (`upcoming` or `completed`), game data (recorded moves, winner), and an optional `tournament_id` (FK to `Tournaments`, `NULL` for standalone games).
-4. **Tournaments:** Stores `tournament_id` (PK), `organizer_id` (FK to `Users`), `location_id` (FK to `Locations`), date/time, `winner_id` (FK to `Users`), and final standings/points.
+3. **Games:** Stores `game_id` (PK), references to the two players (`player1_id`, `player2_id` — FKs to `Users`), their ELO ratings at the time of the match, `location_id` (FK to `Locations`), scheduled date/time, game status (`upcoming`, `completed`, `disputed`, or `cancelled`), `player1_submitted_result`, `player2_submitted_result`, `dispute_reason`, `submitted_at` timestamp, game data (optional recorded moves, winner), and an optional `tournament_id` (FK to `Tournaments`, `NULL` for standalone games).
+4. **Tournaments:** Stores `tournament_id` (PK), `organizer_id` (FK to `Users`), `location_id` (FK to `Locations`), date/time, `min_elo`, `max_elo`, `max_participants`, `winner_id` (FK to `Users`), and final standings/points.
 5. **Tournament_Participants (Junction Table):** Resolves the many-to-many relationship between `Users` and `Tournaments`, storing `tournament_id` (FK), `user_id` (FK), registration status, and individual tournament score.
 
 ---
